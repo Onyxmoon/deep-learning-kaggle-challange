@@ -41,8 +41,8 @@ Thumbs.db  # Windows
 desktop.ini
 
 # Große Daten
-data/
 outputs/
+!outputs/.gitkeep
 *.h5  # HDF5-Dateien
 *.model  # Modell-Dateien
 *.weights
