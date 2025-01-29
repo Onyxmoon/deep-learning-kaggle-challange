@@ -1,0 +1,60 @@
+# Virtuelle Umgebung
+venv/
+.env  # Falls sensible Daten wie API-Schlüssel enthalten sind
+*.env
+
+# Python generierte Dateien
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# Log-Dateien
+*.log
+
+# Cache-Dateien
+*.cache
+*.egg-info/
+*.eggs/
+*.egg
+
+# Datenbank-Dateien
+*.sqlite3
+*.db
+
+# Kompilierte Dateien
+*.so
+*.dll
+*.dylib
+
+# IDE-spezifische Dateien
+.vscode/
+.idea/
+*.iml
+
+# Betriebssystem-spezifische Dateien
+.DS_Store  # macOS
+Thumbs.db  # Windows
+desktop.ini
+
+# Große Daten
+outputs/
+!outputs/.gitkeep
+*.h5  # HDF5-Dateien
+*.model  # Modell-Dateien
+*.weights
+
+# Docker oder CI/CD (falls verwendet)
+docker-compose.override.yml
+build/
+dist/
+*.dockerignore
+
+# Sonstige temporäre Dateien
+*.tmp
+*.swp
+*.bak
+*.old
